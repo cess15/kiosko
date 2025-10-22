@@ -90,7 +90,7 @@ const Index = () => {
   const completePayment = () => {
     toast({
       title: "¡Pago exitoso!",
-      description: `Total pagado: $${total.toFixed(2)} MXN`,
+      description: `Total pagado: $${total.toFixed(2)} $`,
     });
     setCart([]);
     setShowPayment(false);
@@ -164,7 +164,7 @@ const Index = () => {
                 <div className="text-7xl">{product.image}</div>
                 <h3 className="text-xl font-semibold text-center">{product.name}</h3>
                 <Badge variant="secondary" className="text-lg px-4 py-1">
-                  ${product.price} MXN
+                  ${product.price} $
                 </Badge>
                 <Button size="lg" className="w-full text-lg py-6">
                   <Plus className="mr-2" /> Agregar
@@ -198,7 +198,7 @@ const Index = () => {
                       <div className="flex-1">
                         <h4 className="text-xl font-semibold">{item.name}</h4>
                         <p className="text-lg text-muted-foreground">
-                          ${item.price} MXN
+                          ${item.price} $
                         </p>
                       </div>
                       <div className="flex items-center gap-2">
@@ -238,7 +238,7 @@ const Index = () => {
                     <div className="flex justify-between items-center">
                       <span className="text-2xl font-bold">Total:</span>
                       <span className="text-3xl font-bold">
-                        ${total.toFixed(2)} MXN
+                        ${total.toFixed(2)} $
                       </span>
                     </div>
                   </CardContent>
@@ -272,11 +272,11 @@ const Index = () => {
                 <div className="space-y-2 text-lg">
                   <div className="flex justify-between">
                     <span>Subtotal:</span>
-                    <span>${total.toFixed(2)} MXN</span>
+                    <span>${total.toFixed(2)} $</span>
                   </div>
                   <div className="flex justify-between font-bold text-2xl pt-2 border-t">
                     <span>Total:</span>
-                    <span>${total.toFixed(2)} MXN</span>
+                    <span>${total.toFixed(2)} $</span>
                   </div>
                 </div>
               </CardContent>
